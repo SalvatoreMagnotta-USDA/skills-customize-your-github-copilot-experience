@@ -72,6 +72,13 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "api-testing-with-pytest",
+      "title": "Testing a FastAPI Task Tracker with pytest",
+      "description": "Write API tests with pytest and FastAPI TestClient, covering CRUD routes, validation errors, and missing tasks.",
+      "path": "assignments/api-testing-with-pytest",
+      "dueDate": "2027-01-13"
     }
   ]
 }
